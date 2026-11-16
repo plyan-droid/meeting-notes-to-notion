@@ -1,0 +1,17 @@
+{
+  "_readme": "Copy this file to glossary.json. 'confident' fixes are applied automatically to transcripts. Move an entry there only once you are sure of the real value. 'confirm' entries are never applied.",
+  "confident": {
+    "terraform": "Terraform",
+    "kibana": "Kibana"
+  },
+  "context_dependent": {
+    "_note": "Do NOT blind-substitute these; decide from context."
+  },
+  "confirm": {
+    "_note": "Heard in transcripts but the real value is not known yet."
+  },
+  "keep_as_is": {
+    "_note": "Correct already; do not change these.",
+    "terms": []
+  }
+}

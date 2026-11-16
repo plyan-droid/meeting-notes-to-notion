@@ -1,0 +1,43 @@
+{
+  "generated_title": "Release Status Check-in",
+  "action_items": [
+    {
+      "text": "Update the release notes before the Friday release (Speaker 2 said they will)",
+      "times": [
+        "00:12"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Release Status",
+      "topics": [
+        {
+          "title": "Build and timing",
+          "times": [],
+          "points": [
+            {
+              "text": "The build is ready",
+              "times": [
+                "00:05"
+              ]
+            },
+            {
+              "text": "Plan to ship on Friday",
+              "times": [
+                "00:05"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unclear who approves the final checklist",
+          "times": [
+            "00:20"
+          ],
+          "points": []
+        }
+      ]
+    }
+  ]
+}

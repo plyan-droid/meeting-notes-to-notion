@@ -1,0 +1,21 @@
+# Secrets and settings
+.env
+
+# Meeting content and records: never commit
+transcripts/*
+!transcripts/.gitkeep
+processed.json
+glossary.json
+notion_import/sample/
+
+# Real skill file (contains real meeting examples). A cleaned copy lives in skill/
+.claude/
+
+# Build output
+.build/
+*.app/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
