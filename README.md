@@ -53,6 +53,8 @@ Before using any of this on a work computer, check what your agency allows: pers
    cp glossary.example.json glossary.json
    ```
 
+   Add your team's names under `roster` in `glossary.json` (names only). Claude uses it to fix misheard names, and marks a name unclear when it can't tell.
+
 6. **Check the connection.** This only reads, and lists the table's columns (it should show Name, Type, Status, URL and Project Name).
 
    ```bash

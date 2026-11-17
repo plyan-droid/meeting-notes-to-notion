@@ -13,5 +13,10 @@
   "keep_as_is": {
     "_note": "Correct already; do not change these.",
     "terms": []
+  },
+  "roster": {
+    "_note": "Correct spellings of the people you meet, as they are called in meetings. 'confirmed' = checked by you; 'to_confirm' = only heard in transcripts so far, with where. Keep names only: no employers, job titles or contact details.",
+    "confirmed": [],
+    "to_confirm": {}
   }
 }
