@@ -1,11 +1,11 @@
 ---
 name: notion-meeting-import
-description: Turn a GovTech Transcribe transcript into a Notion meeting page in the house format: generated title, Action Items, themed sections, full transcript. Use for every new meeting recording.
+description: Turn a Transcribe X transcript into a Notion meeting page in the house format: generated title, Action Items, themed sections, full transcript. Use for every new meeting recording.
 ---
 
 # Transcribe to Notion meeting page
 
-GovTech Transcribe does the transcription. You write the summary. Notion stores the result.
+Transcribe X does the transcription. You write the summary. Notion stores the result.
 
 Transcribe's own summary is not good enough and Notion's AI garbles local names, so the summary is written here, from the transcript, following the format spec below. When the user has also exported Transcribe's *minutes*, fold what they add into the same Summary (a `Decisions` section, a `Risks and Open Items` section, cross-checks); the user chose one combined Summary on 16 Nov 2026, not a separate Minutes tab. The transcript stays the source of truth. That spec is not a suggestion. It is reverse-engineered from the user's existing pages and every new page must match it.
 
