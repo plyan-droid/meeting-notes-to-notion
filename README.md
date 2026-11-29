@@ -2,6 +2,11 @@
 
 Two small tools that work together:
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/flow-dark.svg">
+  <img alt="Pipeline: the Mac recorder produces an mp4, Transcribe X produces a transcript, Claude plus the skill writes the summary, the Python importer checks it and creates the Notion page. The importer never writes prose itself." src="docs/flow-light.svg">
+</picture>
+
 | Part | What it does | Runs on |
 |---|---|---|
 | **Meeting Recorder** (`Sources/`, `build.sh`) | A Mac app that records a meeting (microphone plus everything the Mac plays, optionally the screen) and saves it as an `.mp4` in `Movies/Meeting Recorder`. | macOS 15 or later only |
